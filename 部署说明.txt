@@ -1,27 +1,19 @@
-RIMELYNX Launch Video Content Brief
+RIMELYNX — 17-slide HTML presentation
 
-The site has 17 slides and an English interface.
+Upload index.html and all slide-*.webp and thumb-*.webp files together.
+GitHub Pages: publish main / (root). No build step is required.
 
-Deployment
-Upload every file in this folder to the same directory on a static host.
-index.html must be at the root of the published directory. No build step is needed.
-Keep all slide-*.webp and thumb-*.webp files beside index.html.
-GitHub Pages: publish main / (root).
+Browse slides 1–17 directly. The bottom strip has one numbered thumbnail for each slide.
+Select All 17 slides to see the complete overview and search slide content.
 
-Performance
-Each slide is a separate 2160 x 1215 WebP image. Only the current and neighboring
-slides load at first. The overview loads small thumbnails when opened.
-The page has no external scripts, fonts, trackers, or backend dependencies.
-
-Controls
-Left / Right or PageUp / PageDown: previous / next page
-Home / End: first / last page
-G: page overview
+Left / Right, PageUp / PageDown: previous / next slide
+Home / End: first / last slide
+Space / Shift+Space: next / previous slide
+G: all 17 slides
 /: search
-R: continuous reading
-F: presentation mode
+F: fullscreen presentation
 Escape: close dialog or exit presentation
 ?: keyboard shortcuts
 
 The separate downloadable index.html is a self-contained offline copy.
-The hosted version in this folder uses separate assets for faster loading.
+The deployment folder uses separate images for faster loading.
