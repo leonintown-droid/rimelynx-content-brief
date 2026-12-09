@@ -1,15 +1,22 @@
 # RIMELYNX Content Brief
 
-A 17-slide HTML presentation with an English interface, page search, keyboard navigation, continuous reading, and presentation mode.
+A 17-slide HTML presentation with a fully English interface. Browse slides 1–17 in order, select individual slides from the bottom thumbnail strip, or open the complete slide overview. There are no grouped sections or sidebar navigation.
 
-Open the published site: https://leonintown-droid.github.io/rimelynx-content-brief/
+Live site: https://leonintown-droid.github.io/rimelynx-content-brief/
 
 ## Deployment
 
-Publish the `main` branch from `/ (root)` with GitHub Pages. No build or backend is required. Keep `index.html`, all `slide-*.webp` images, and all `thumb-*.webp` images together.
+Publish `main` from `/ (root)` with GitHub Pages. Keep `index.html` and every `slide-*.webp` and `thumb-*.webp` file in the same directory. No build or backend is required.
 
-## Performance
+## Controls
 
-The presentation uses separate WebP images. It loads the current and neighboring slides on demand and loads small thumbnails when the overview opens.
+- Left / Right or PageUp / PageDown: previous / next slide
+- Home / End: first / last slide
+- Space / Shift+Space: next / previous slide
+- G: all 17 slides
+- /: search slides
+- F: fullscreen presentation
+- Escape: close a dialog or exit presentation
+- ?: keyboard shortcuts
 
-The original page layout is preserved. Slide text is included in HTML for search and screen readers. The Chinese annotation on the visual-reference slide has been translated into English.
+Each slide is a separate WebP image. The current slide and its neighbors load on demand. The bottom strip uses small thumbnails. Slide text remains in HTML for search and screen readers.
